@@ -64,8 +64,7 @@
 
     <!-- 「获取」等待/复制弹窗（含积分不足看广告、限流、回退等全部状态） -->
     <TransferStatusDialog />
-    <!-- 弹窗公告：内容来自官方站后台配置（/api/notice-popup），关闭时自动不弹 -->
-    <NoticeModal />
+    <!-- 弹窗公告已去掉：内容来自官方站后台推送，不在本站显示 -->
   </div>
 
   <!-- 全站 Toast -->
@@ -77,7 +76,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from "vue";
 import TransferStatusDialog from "./components/TransferStatusDialog.vue";
-import NoticeModal from "./components/NoticeModal.vue";
 import HomeView from "./views/HomeView.vue";
 import DailyView from "./views/DailyView.vue";
 import AboutView from "./views/AboutView.vue";
